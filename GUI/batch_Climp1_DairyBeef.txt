@@ -1,0 +1,366 @@
+
+* ---------------------------------
+*
+* General settings for batch file mode
+*
+* ---------------------------------
+
+
+* Enter here the output directory for the HTML page with the report from the batch mode
+
+output dir = C:\Temp
+
+work dir = ..\gams
+
+Res dir = ..\results
+
+Restart dir = T:\britz\dairydyn\restart
+
+Dat dir = ..\dat
+
+* ---------------------------------
+*
+* Task specific settings for batch file mode
+*
+* ---------------------------------
+
+
+  task = Single farm run
+
+   Scenario description = NorwayDairy_NOK
+
+********************
+* Selections for NOK
+********************
+  Machinery = mach_no
+  Stables = stables_no
+  Silos = silos_no
+  Buildings = buildings_no
+  Cattle = cattle_no
+  Single farm premium = 3000.0
+  Cow coupled premium (Eur/head/yr) = 1000.0
+  Cost of male sexing = 500
+  Cost of female sexing = 500
+  Calves, other cost per year = 800
+  Calves coupled premium (Eur/head/yr) = 0.0
+   CalvAttributes = 0.0,4,4.5,10.0,0.0,1.0,0.98,0.98,0.0,1.02,1.06,1.02,0.0,0.02,0.04,0.05,0.0,335.5,395.0,365.0,
+  Heifers, other cost per year = 800
+  Heifers coupled premium (Eur/head/yr) = 0.0
+  HeifersAttributesBase = 0.0,180.0,400.0,400.0,400.0,280.0,0.0,0.0,400.0,580.0,580.0,580.0,580.0,0.0,0.0,220.0,270.0,275.0,265.0,365.0,0.0,0.0,55.0,55.0,55.0,55.0,55.0,0.0,0.0,38,30,30,0.0,0.0,0.0,
+  Bulls, other cost per year = 800
+  Bulls coupled premium (Eur/head/yr) = 0.0
+  BullsAttributesBase = 0.0,180.0,280.0,0.0,0.0,0.0,0.0,0.0,280.0,642.0,0.0,0.0,0.0,0.0,0.0,80.0,260.0,0.0,0.0,0.0,0.0,0.0,55.0,56.0,0.0,0.0,0.0,0.0,0.0,38,30,0.0,0.0,0.0,0.0,
+  cropsGmsFile = crops_no
+  Crop operations = cropop_no
+  Milk (cent/liter) = 535
+  Price male calf base breed (Euro/head) = 740
+  Price male calf cross-breed (Euro/head) = 2390
+  Price female calf base breed (Euro/head) = 200
+  Price female calf cross-breed (Euro/head) = 1360
+  InputsGDX = inputs_no
+  InputPrice = 0.0,2050.0,1450.0,2005.0,2220.0,2200.0,860.0,400,1840,310,175,115,90,0.01,2200,2300,2700,21100,11500,2200,11500,2200,10000,7000,7000,7000,7000,7,2.9,2.38,10,3.1,2.36,4.49,0.54,10,10,10,10,25,99.1,482,0.1,5700,1150,1320,17750,1440,1440,1440,1440,80000,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,
+  Gross wage (incl. social security) = 200.0
+  Crop Prices = 0.0,1590.0,1510.0,1810.0,1810.0,1810.0,3470.0,1800.0,320.0,1640.0,10.0,1980.0,1980.0,10.0,10.0,1800.0,0.0,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,1.4E-44,
+  Cereal straw (Euro/ton) = 1150
+  File with calibration results = farm_Climp1_DairyBeef_NOK
+
+********************
+* Selections for EUR
+*********************
+*  Machinery = mach_de
+*  Stables = stables_de
+*  Silos = silos_de
+*  Buildings = buildings_de
+*  Cattle = cattle_de
+*  Single farm premium = 279.0
+*  Cow coupled premium (Eur/head/yr) = 1208.0
+*  Cost of male sexing = 50
+*  Cost of female sexing = 50
+*  Calves coupled premium (Eur/head/yr) = 187.5
+*  Calves coupled premium (Eur/head/yr) = 0
+*  Calves, other cost per year = 50
+*  CalvAttributes = 0.0,4,4.5,10.0,0.0,1.0,0.98,0.98,0.0,1.02,1.06,1.02,0.0,0.02,0.04,0.05,0.0,335.5,395.0,365.0,
+*  Heifers, other cost per year = 50
+*  Heifers coupled premium (Eur/head/yr) = 187.5
+*  HeifersAttributesBase = 0.0,180.0,400.0,400.0,400.0,280.0,0.0,0.0,400.0,580.0,580.0,580.0,580.0,0.0,0.0,220.0,270.0,275.0,265.0,365.0,0.0,0.0,55.0,55.0,55.0,55.0,55.0,0.0,0.0,3.8,3.0,3.0,0.0,0.0,0.0,
+*  Bulls, other cost per year = 50
+*  Bulls coupled premium (Eur/head/yr) = 187.5
+*  BullsAttributesBase = 0.0,180.0,280.0,0.0,0.0,0.0,0.0,0.0,280.0,642.0,0.0,0.0,0.0,0.0,0.0,80.0,260.0,0.0,0.0,0.0,0.0,0.0,55.0,56.0,0.0,0.0,0.0,0.0,0.0,3.8,3.0,0.0,0.0,0.0,0.0,
+*  cropsGmsFile = crops_de
+*  Crop operations = cropop_de
+*  Milk (cent/liter) = 32
+*  Price male calf base breed (Euro/head) = 74
+*  Price male calf cross-breed (Euro/head) = 239
+*  Price female calf base breed (Euro/head) = 20
+*  Price female calf cross-breed (Euro/head) = 136
+*  InputsGDX = inputs_de
+*  InputPrice = 0.0,205.0, 145.0, 205.0, 220.0,220.0,86.0,40.0,184.0,31.0,17.5,11.5,9.0,0.001,220.0,230.0,270.0,2110.0,1150.0,338.0,1150.0,220.0,1000.0,700.0,700.0,700.0,700.0,0.7,0.29,0.238,1.0,0.31,0.236,0.449,0.054,1.0,1.0,1.0,1.0,2.5,9.91,48.2,0.01,570.0,115.0,132.0,1775.0,144.0,144.0,144.0,144.0,8000.0,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,
+*  Gross wage (incl. social security) = 24.0
+*  Gross wage (incl. social security) = 2.0
+*  Crop Prices = 0.0,159.0,151.0,151.0,181.0,181.0,347.0,180.0,32.0,164.0,1.0,198.0,198.0,1.0,1.0,180.0,0.0,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,
+*  Cereal straw (Euro/ton) = 115
+*  File with calibration results = farm_Climp1_DairyBeef_EUR
+
+***********************
+**** General selections
+***********************
+  Farm branches = Dairy,Beef,Arable
+*  Farm branches = Arable
+*  Definition of herd size = Number
+*  Monthly resolution of herds in model = 1
+*  Sets = sets_de
+*  Feeds = feeds_de
+*  Stochastic programming = false
+*  Post-Model stochastics = false
+*  Allow for off farm work = false
+  Allow hiring full-time farm workers = true
+   Max workers hired = 1
+   Yearly effective work hours hired labour = 610
+*   Yearly effective work hours hired labour = 1000
+*  Allow buying or selling land = false
+*  Allow leasing land = false
+*  Land rent [Euro/ha] = 310
+*  Contract length = 10
+*   Calibrate = false
+*   Calibrate = true
+*  File with calibration bounds = farm_empty
+   File with calibration bounds = farm_Climp1_DairyBeef
+*  Yields = 5
+*  Yields = 20
+*  Output prices = 5
+*  Output prices = 20
+*  Input prices = 5
+*  Input prices = 20
+*  Cost = 5
+*  Cost = 20
+*  Feed requirements = 10
+*  Labour requirements = 10
+*  Lower bounds on ojective [%] = 95
+*  File with calibration results = farm_empty
+*  Dynamics\n in model = Comparative-static
+*  First Year = 2010
+*  Last Year = 2020
+*  Construction year of stables\n resp. age of machinery = 1990
+*  Initial machinery park = true
+*  Threshold for non-continous investment (Euro /ha or hour) = 3.0
+  Treat initial assets as sunk cost = true
+  Disable investment in new stable = true
+*  Determination of land endowment = Total arab and grass land
+  Arable land = 33.78
+  Grassland = 29.47
+*  Grassland = 0
+*  Pasture land = 1.59
+*  Pasture land = 0
+*  Total land = 64.84
+*  Total land = 33.78
+*  Share of Grassland = 0.5
+*  Share of pasture land = 0.5
+*  Current ha gras per cows = 1.0
+*  Current ha arable per cows = 1.0
+*  Current ha arable per fattner = 0.07
+*  Current ha arable per sow = 0.15
+   Allow grassland (not pasture) on arable land = true
+*  Max stocking rate = 6.0
+*  Premium for ecological farming = 215.0
+  AWU = 3
+  Actual working hours annually\n for first AK = 1900
+  Actual working hours annually\n for second AK = 1700
+  Actual working hours annually\n for further AK = 1700
+*  Value of leisure [Euro/hour] = 0.1
+*  Household consumption for first family member = 10000
+*  Growth rate of household consumption in % p.a. = 0.0
+*  Growth rate of output prices in % p.a. = 0.0
+*  Income tax = None
+*  Taxes = 0.0,10000.0,20000.0,30000.0,40000.0,50000.0,60000.0,70000.0,100000.0,200000.0,0.0,1.0,12.0,7.0,4.0,3.0,2.0,2.0,4.0,5.0,
+*  TaxesCouple = 0.0,10000.0,20000.0,30000.0,40000.0,50000.0,60000.0,70000.0,100000.0,200000.0,0.0,3.0,17.0,6.0,1.0,2.0,5.0,2.0,6.0,2.0,
+*  Data file for pigs = pigs_de
+*  Number of sows = 250
+*  Sows per ha = 1.5
+*  Number of fattners = 1800
+*  Fattners per ha = 1.5
+*  Reduced N/P Feeding = false
+*  Cow breed = Holstein
+*  Type cows = HF
+  Milk yield (in 100 kg/hd) = 92
+  Number of cows = 37
+*  Cows per ha = 1.5
+*  Max yearly growth rate of cow herd (%) = 4.0
+*  Cow stable inventory = Slatted_floor
+*  Number of mother cows = 100
+*  Mother cows coupled premium (Eur/head/yr) = 0.0
+*  Mothercow breed = Angus
+*  Type mothercows = MC
+*  Mother cows stable inventory = Slatted_floor
+*  Cross breeding = false
+*  Cross breed = myCrossBreed
+*  Use male sexing = false
+*  Use female sexing = false
+*  Sexed semen accuracy = 90
+*  Additional inseminations = 0.34
+*  Allow selling cows before last lactation = false
+*  Group calvings = false
+*  Calving Months = JAN,FEB
+*  Grazing Cows =
+*  Partial grazing cows = MAR,APR,MAY,JUN,JUL,AUG,SEP
+*  No grazing cows = JAN,FEB,MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT,NOV,DEC
+*   CalvAttributes = 0.0,4,4.5,10.0,0.0,1.0,0.98,0.98,0.0,1.02,1.06,1.02,0.0,0.02,0.04,0.05,0.0,335.5,395.0,365.0,
+*   CowAttributes = 0.0,580.0,650.0,650.0,0.0,51.0,56.0,57.0,0.0,51.81,51.81,51.81,
+*  Number of calves = 0
+*  Calves stable inventory = Slatted_floor
+*  Allow buying of calves = false
+*  Grazing calves = APR,MAY,JUN,JUL,AUG,SEP
+*  Partial grazing calves = MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT
+*  No grazing calves = JAN,FEB,MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT,NOV,DEC
+*  CalvesAttributesMC = 0.0,50.0,50.0,0.0,180.0,180.0,0.0,210.0,240.0,0.0,100.0,100.0,0.0,2.2,1.65,
+*  CalvesAttributesCross = 0.0,50.0,50.0,0.0,180.0,180.0,0.0,210.0,240.0,0.0,100.0,100.0,0.0,5.57,3.16,
+*  Number of heifers = 0
+*  Heifers stable inventory = Slatted_floor
+  Allow selling of heifers = true
+*  Allow buying of heifers = false
+*  Grazing heifers = APR,MAY,JUN,JUL,AUG,SEP
+*  Partial grazing heifers = MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT
+*  No grazing heifers = JAN,FEB,MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT,NOV,DEC
+* HeifersAttributesBase = 0.0,180.0,400.0,400.0,400.0,280.0,0.0,0.0,400.0,580.0,580.0,580.0,580.0,0.0,0.0,220.0,270.0,275.0,265.0,365.0,0.0,0.0,55.0,55.0,55.0,55.0,55.0,0.0,0.0,51.38,0.0,0.0,0.0,0.0,0.0,
+*  HeifersAttributesBase = 0.0,180.0,280.0,280.0,280.0,0.0,0.0,0.0,280.0,580.0,580.0,580.0,0.0,0.0,0.0,100.0,300.0,365.0,365.0,0.0,0.0,0.0,55.0,55.0,55.0,55.0,0.0,0.0,0.0,38,30,30,0.0,0.0,0.0,
+*  HeifsAttributesMC =   0.0,180.0,280.0,280.0,280.0,0.0,0.0,0.0,280.0,580.0,580.0,580.0,0.0,0.0,0.0,100.0,300.0,365.0,365.0,0.0,0.0,0.0,55.0,55.0,55.0,55.0,0.0,0.0,0.0,3.8,3.0,3.0,0.0,0.0,0.0,
+*  HeifsAttributesCross = 0.0,180.0,280.0,0.0,0.0,0.0,0.0,0.0,280.0,580.0,0.0,0.0,0.0,0.0,0.0,60.0,210.0,0.0,0.0,0.0,0.0,0.0,55.0,55.0,0.0,0.0,0.0,0.0,0.0,3.8,3.0,0.0,0.0,0.0,0.0,
+*  Number of bulls = 100
+*  Bulls stable inventory (overwritten by heifs) = Slatted_floor
+*  Allow buying of young bulls = false
+*  Grazing bulls = APR,MAY,JUN,JUL,AUG,SEP
+*  Partial grazing bulls = MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT
+*  No grazing bulls = JAN,FEB,MAR,APR,MAY,JUN,JUL,AUG,SEP,OCT,NOV,DEC
+*  BullsAttributesMC = 0.0,180.0,280.0,0.0,0.0,0.0,0.0,0.0,280.0,580.0,0.0,0.0,0.0,0.0,0.0,60.0,210.0,0.0,0.0,0.0,0.0,0.0,55.0,55.0,0.0,0.0,0.0,0.0,0.0,3.8,3.0,0.0,0.0,0.0,0.0,
+*  BullsAttributesCross = 0.0,180.0,280.0,0.0,0.0,0.0,0.0,0.0,280.0,580.0,0.0,0.0,0.0,0.0,0.0,60.0,210.0,0.0,0.0,0.0,0.0,0.0,55.0,55.0,0.0,0.0,0.0,0.0,0.0,3.8,3.0,0.0,0.0,0.0,0.0,
+*  Nutrient content gras = 0.0,150.0,180.0,200.0,350.0,350.0,350.0,860.0,0.0,170.0,240.0,275.0,192.0,190.0,258.0,315.0,0.0,380.0,490.0,550.0,410.0,410.0,510.0,606.0,0.0,215.0,172.0,150.0,190.0,188.0,160.0,98.0,0.0,152.0,137.0,130.0,149.0,141.0,129.0,118.0,0.0,10.0,6.0,3.0,7.0,7.0,5.0,-3.0,0.0,7.06,6.02,5.78,6.65,6.2,5.66,5.27,0.0,11.52,11.11,9.78,10.95,10.29,9.6,9.05,0.0,100.0,100.0,100.0,40.0,20.0,15.0,105.0,0.0,38.0,35.0,32.0,40.0,42.0,37.0,23.0,
+  Grasland management = 0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.53,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.53,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+
+  CropsSel = WinterWheat,WinterBarley,SummerCere,Idle
+Cropyield = 0.0,7.0,5.9,6.6,6.0,6.0,3.5,45.0,60.0,9.8,14.0,3.5,4.0,40.0,44.0,10.2,0.0,18.0,0.0,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,0.0,
+*  Use different crop intensities = False
+*  Ecological farming = off
+*  Plough based tillage = true
+*  Minimum tillage = false
+*  No tillage with direct sowing = false
+*  Use crop rotations = false
+*  Allow feed use of catch crops = false
+  Crop rotations = WC_WC_PO  "winterCere.winterCere.potatoes",WC_WC_SC  "winterCere.winterCere.summerCere",WC_WC_SU  "winterCere.winterCere.sugarBeet",WC_WC_OT  "winterCere.winterCere.other",WC_WC_ID  "winterCere.winterCere.idle",WC_SC_PO  "winterCere.summerCere.potatoes",WC_SC_SU  "winterCere.summerCere.sugarBeet",WC_SC_ID  "winterCere.summerCere.idle",WC_SC_OT  "winterCere.summerCere.other",SC_SC_WC  "summerCere.summerCere.winterCere",SC_SC_ID  "summerCere.summerCere.idle",SC_SC_PO  "summerCere.summerCere.potatoes",WC_PO_ID  "winterCere.potatoes.idle",SC_PO_ID  "summerCere.potatoes.idle",WC_ID_ID  "winterCere.idle.idle",SC_ID_ID  "summerCere.idle.idle",PO_ID_ID  "potatoes.idle.idle",ID_ID_ID  "idle.idle.idle",PO_OT_WC  "potatoes.other.winterCere",SU_OT_WC  "SugarBeet.other.winterCere",PO_OT_SC  "potatoes.other.summerCere",SU_OT_SC  "SugarBeet.other.summerCere",SU_OT_PO  "SugarBeet.other.potatoes"
+*  Fertilization = Default
+*  Nutrient loss depending on storage time = false
+*  Manure Emission Rights = 0
+*  Allow manure export = false
+*  Costs manure export (Euro/m3) = 12.0
+*  % manure cost increase under FO 17 = 0.0
+*  Allow manure import = false
+*  Costs imported manure (Euro/m3) = 5.0
+*  Maximum manure import (m3/ha) = 100.0
+*  Number of plots = 1
+*  Average plot size = 2ha
+*  Mechanisation = 67kW
+*  Climate zones = cz12
+*  Soil = 0.0,1.0,0.0,0.0,
+*  EEG versions = E2004      "EEG 2004",E2009      "EEG 2009"
+*  Biogas plant sizes = 500KW
+*  Purchase options = MaizSil "Maize silage",GrasSil "Gras silage",ManCatt "Cattle manure",ManPig  "Pig manure"
+*  Existing biogasplant = false
+*  Current plant size = 500KW
+*  Current EEG = E2004
+*  Construction Year = 2004
+*  Reduction of Input Use(%) = 0
+*  Scenario Premium (Euro/kWh) = 0.0
+*  Pork (Euro/kg) = 1.44
+*  Piglet, 30 kg (Euro/head) = 48.2
+*  Piglet, 8 kg (Euro/head) = 27.6
+*  Old sow (Euro/head) = 260
+*  Allow selling of silage maize = false
+*  Allow selling of gras silage = false
+*  Crop Prices = 0.0,2900.88,2586.38,2367.17,3470.0,1800.0,320.0,1640.0,0.0,1980.0,1980.0,0.0,0.0,0.0,1800.0,1.4E-45,0.0,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,1.4E-45,0.0,
+*  Allow purchases of silage maize = false
+*  Allow purchases of gras silage = false
+*  Manure application = Contract work
+*  Variation from standard application costs = 0.0
+*  Include social accounting = false
+  Include environmental accounting = true
+  emissionsModule = env_acc_module_de
+  emissionsCoef = env_acc_de
+  emissionsFile = emissions_de
+*  Include upstream emissions = false
+*  Upstream emission factors = upstreamEF_de
+*  Carbon Tax = 20.0
+  Greening = false
+  Restriction from German Fertilizer directive = false
+*  Fertilizer Ordinance module = fertord_module_DE
+*  Fertilizer Ordinance data = fertord_duev2020
+*  Share of arable land in nitrate polluted zones = 0.0
+*  Share of grassland in nitrate polluted zones = 0.0
+*  Share of pasture in nitrate polluted zones = 0.0
+*  Months manure storage available = 6.0
+*  Share of P enriched soil, no surplus allowed = 0.0
+*  Other technique than broadcast spreader available = 0
+*  Farmgate balance = false
+*  Agri-environmental schemes = true
+*  Agri-environmental schemes module = aes_module_NR
+*  Agri-environmental schemes data = aes_NR
+*  Share of land in WFD area = 0.0
+*  Share of land qualified for erosion protection = 0.0
+*  Land in meters neighbouring surface waters = 0
+*  Stochastic output prices = Core branch outputs
+*  Stochastic input prices = Inputs
+*  Variance of Wiener process outputs = 0.22
+*  Speed of mean reversion outputs = 0.22
+*  Variance of Wiener process inputs = 0.22
+*  Speed of mean reversion inputs = 0.22
+*  Scenarios = 1000
+*  Leaves = 3
+*  Risk model = None
+*  Threshold relative to NPV with only of farm work % = 75
+*  Maximal probability to undercut % = 5
+*  Weight for negative deviations resp. expected shortfall % = 100
+*  Maximum mean shortfall % = 100
+*  Solver = CPLEX
+*  Max. Solution Time (sec) = 60*60
+*  Max. number of iterations = 1.E7
+*  Relative optimality tolerance (%) = 1.0
+  Relative optimality tolerance (%) = 0.0
+*  Print gams code to listing = offListing
+   Print gams code to listing = onListing
+*  Symbol list = offSymList
+*  Symbol list with cross references = offSymxRef
+*  Profile = 0
+*  ProfileTol = 0.1
+*  Solution printing = Variables and equations
+*  Supress solution during heuristics = true
+*  Supress solution during heuristics = false
+*  Supress solution during RMIP = true
+*  Limrow = 0
+*  Limrow = 100
+*  Limcol = 0
+*  Limcol = 100
+*  Stop point = None
+*  Use heuristics to reduce number of binaries = true
+*  Use heuristics to reduce number of binaries = false
+*  Use partial MIP presolve = false
+*  Use heuristic fixing of binaries = 6
+*  Tuning = false
+*  Priorities = false
+*  Results from previous tuning = false
+*  Use RMIP = false
+*  Sensitvity analysis with land endowment for derive marginals = false
+*  p_res to listing = false
+*  Gross margins to listing = true
+*  Feed detail to listing = true
+*  Fertilization to listing = false
+*  Emissions to listing = false
+*  Fixed crop results = None
+*  Fixed crop levels = 0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+*  Force manure application = Off
+*  Fixing mode for animals = Lower level
+*  Force minimum number of cows in each year = 0.0
+*  Force minimum number of mothercows in each year = 0.0
+*  Force minimum number of sows in each year = 0.0
+*  Force minimum number of bulls in each year = 0.0
+*  Force minimum number of fattners in each year = 0.0
+*  Biogas plant (dynamic) = false
+*  Force biogas plant (compStat) EM 2009 = false
+
+  execute=Gamsrun

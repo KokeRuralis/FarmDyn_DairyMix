@@ -1,0 +1,40 @@
+GAMS 39.3.0  55b56f9b Jul 7, 2022           WEX-WEI x86 64bit/MS Windows - 03/02/25 16:38:10 Page 1
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+C o m p i l a t i o n
+
+
+   1  ********************************************************************************
+       
+         CAPRI project
+       
+         GAMS file : initialize_cropsData.gdx
+       
+         @purpose  :
+         @author   :
+         @date     : 11.03.19
+         @since    :
+         
+         @refDoc   :
+         @seeAlso  :
+         @calledBy :
+       
+  18  ********************************************************************************
+
+
+COMPILATION TIME     =        0.000 SECONDS      3 MB  39.3.0 55b56f9b WEX-WEI
+GAMS 39.3.0  55b56f9b Jul 7, 2022           WEX-WEI x86 64bit/MS Windows - 03/02/25 16:38:10 Page 2
+G e n e r a l   A l g e b r a i c   M o d e l i n g   S y s t e m
+E x e c u t i o n
+
+
+EXECUTION TIME       =        0.000 SECONDS      4 MB  39.3.0 55b56f9b WEX-WEI
+
+
+USER: MUD- 2 User License                            S221130|0002CO-WIN
+      Ruralis Institute for rural and regional research, IT DDC15650-S1
+
+
+**** FILE SUMMARY
+
+Input      C:\Users\LennartKokemohr\Documents\FarmDyn\DairyMix\trunk\dat\User\cropsData_DE1_Default.gms
+Output     C:\Users\LennartKokemohr\Documents\FarmDyn\DairyMix\trunk\dat\User\cropsData_DE1_Default.lst

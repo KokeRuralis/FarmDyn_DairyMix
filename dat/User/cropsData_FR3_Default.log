@@ -1,0 +1,28 @@
+
+--- Job cropsData_FR3_Default.gms Start 03/02/25 16:38:22 39.3.0 55b56f9b WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\GAMS\39\gmsprmNT.txt
+    C:\Users\LennartKokemohr\OneDrive - Ruralis\Documents\GAMS\gamsconfig.yaml
+--- GAMS Parameters defined
+    Input C:\Users\LennartKokemohr\Documents\FarmDyn\DairyMix\trunk\dat\User\cropsData_FR3_Default.gms
+    PageSize 0
+    ScrDir C:\Users\LennartKokemohr\Documents\FarmDyn\DairyMix\trunk\dat\User\225a\
+    SysDir C:\GAMS\39\
+    LogOption 3
+    ErrMsg 1
+    ErrorLog 99
+    IDE 1
+    LstTitleLeftAligned 1
+Licensee: MUD- 2 User License                            S221130|0002CO-WIN
+          Ruralis Institute for rural and regional research, IT DDC15650-S1
+          C:\Users\LennartKokemohr\OneDrive - Ruralis\Documents\GAMS\gamslice.txt
+          License Admin: odd.roger.langorgen@ruralis.no                    
+Processor information: 1 socket(s), 14 core(s), and 20 thread(s) available
+GAMS 39.3.0   Copyright (C) 1987-2022 GAMS Development. All rights reserved
+--- Starting compilation
+--- cropsData_FR3_Default.gms(2346) 3 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- cropsData_FR3_Default.gms(2336) 4 Mb
+--- GDX File (execute_unload) C:\Users\LennartKokemohr\Documents\FarmDyn\DairyMix\trunk\dat\crops_fr3_default.gdx
+*** Status: Normal completion
+--- Job cropsData_FR3_Default.gms Stop 03/02/25 16:38:22 elapsed 0:00:00.020
